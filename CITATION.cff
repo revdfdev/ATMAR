@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "ATMAR: Agentic Tracker Memory And Retrieval"
+message: "If you use ATMAR, please cite this repository and link back to the public case-study materials."
+type: software
+authors:
+  - family-names: "Meizo"
+    given-names: "Rehan M"
+    email: "214839400+rehan-m-meizo@users.noreply.github.com"
+repository-code: "https://github.com/rehan-m-meizo/ATMAR"
+abstract: "ATMAR is a case-study repository for a project-centric continuity method in AI-assisted software development, combining tracker memory, behavioral memory, retrieval, and repository-grounded verification."
+license: "Apache-2.0"
+version: "0.1.0"
+keywords:
+  - agentic software engineering
+  - continuity
+  - project memory
+  - retrieval
+  - software process

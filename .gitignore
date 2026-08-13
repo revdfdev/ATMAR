@@ -1,0 +1,12 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local generated docs or exports
+*.log
+*.tmp
+
+# Mermaid or rendered diagram outputs if generated later
+*.svg
+*.png
+*.pdf
